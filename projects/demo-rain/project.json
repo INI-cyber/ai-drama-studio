@@ -1,0 +1,90 @@
+{
+  "name": "demo-rain",
+  "title": "雨夜门缝",
+  "logline": "她冒雨来找他，他开了一条门缝，说你不该来。",
+  "style": "竖屏电影感短剧，写实摄影，柔光，浅景深，色彩克制，35mm 胶片质感",
+  "format": {
+    "size": "720x1280",
+    "fps": 30,
+    "subtitle": true
+  },
+  "seed": 40933955654573,
+  "characters": {
+    "lead": {
+      "name": "林晚",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "look": "24岁中国女性，黑色长直发，冷白皮，细眉眼，穿深灰风衣，胸前一枚银色小吊坠，神情克制",
+      "ref": "characters/lead.png"
+    },
+    "other": {
+      "name": "陈默",
+      "voice": "zh-CN-YunxiNeural",
+      "look": "28岁中国男性，短发微乱，下颌有淡胡茬，穿黑色高领毛衣，眼神沉",
+      "ref": "characters/other.png"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "开场钩子",
+      "scene": "雨夜的老城区巷口，霓虹招牌映在积水里，暖黄路灯打在伞面的水珠上",
+      "action": "林晚撑着黑伞站在巷口抬头看二楼窗户，雨水顺着伞骨滴落",
+      "camera": "wide",
+      "duration": 3.5,
+      "chars": [
+        "lead"
+      ],
+      "motion": "zoom_in",
+      "lines": [],
+      "status": {
+        "shot": "done"
+      }
+    },
+    {
+      "id": "s02",
+      "beat": "情绪建立",
+      "scene": "狭窄楼梯间，昏黄壁灯，墙皮剥落，楼梯扶手锈迹斑斑",
+      "action": "林晚抬手敲门，指节停在半空，犹豫了一下又收回",
+      "camera": "close",
+      "duration": 3.0,
+      "chars": [
+        "lead"
+      ],
+      "motion": "static",
+      "lines": [
+        {
+          "who": "lead",
+          "text": "……你还在吗。",
+          "at": 0.6
+        }
+      ],
+      "status": {
+        "shot": "done"
+      }
+    },
+    {
+      "id": "s03",
+      "beat": "反转收尾",
+      "scene": "门开了一条缝，室内冷白灯光切在走廊地板上，门后是陈默的半张脸",
+      "action": "陈默低头看着门外的林晚，两人之间隔着一道门缝的光",
+      "camera": "medium",
+      "duration": 3.5,
+      "chars": [
+        "lead",
+        "other"
+      ],
+      "motion": "zoom_out",
+      "lines": [
+        {
+          "who": "other",
+          "text": "你不该来的。",
+          "at": 0.4
+        }
+      ],
+      "status": {
+        "shot": "done"
+      }
+    }
+  ],
+  "bgm": "bgm/rain.mp3"
+}
